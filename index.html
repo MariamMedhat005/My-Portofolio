@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mariam Medhat Omar | Data Analyst & Technical Trainer</title>
+<meta name="claude:search" content="Portfolio of Mariam Medhat Omar, a data analyst and technical trainer from Alexandria, Egypt. A Power BI-inspired single-page site with animated stat cards, services, projects, experience timeline, skills and contact links.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#F4F6FA;--card:#fff;--text:#1B2433;--muted:#5B6678;--line:#E1E6EE;--accent:#E7A900;--accent2:#0F7B8A;--on-accent:#1B2433;--glow:rgba(231,169,0,.15);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1220;--card:#131C2E;--text:#EEF2F8;--muted:#9AA7BD;--line:#22304A;--accent:#F2C811;--accent2:#3CC4D6;--glow:rgba(242,200,17,.12);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B1220;--card:#131C2E;--text:#EEF2F8;--muted:#9AA7BD;--line:#22304A;--accent:#F2C811;--accent2:#3CC4D6;--glow:rgba(242,200,17,.12);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 Poppins,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:20}
+h1,h2,h3{margin:0;line-height:1.2}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:21;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{max-width:1100px;margin:auto;padding:14px 24px;display:flex;gap:20px;align-items:center;overflow-x:auto}
+.logo{font-weight:700;font-size:20px;margin-right:auto;text-decoration:none}
+.logo b{color:var(--accent)}
+nav a:not(.logo){text-decoration:none;color:var(--muted);font-size:15px;white-space:nowrap}
+nav a:not(.logo):hover{color:var(--accent)}
+main{max-width:1100px;margin:auto;padding:0 24px}
+section{padding:80px 0 0}
+.title{font-size:clamp(26px,4vw,34px);font-weight:700;text-align:center}
+.title::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--accent);margin:12px auto 10px}
+.sub{text-align:center;color:var(--muted);margin:0 auto 40px;max-width:60ch}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding-top:56px}
+.hi{color:var(--accent2);font-weight:500}
+.hero h1{font-size:clamp(38px,7vw,64px);font-weight:700;margin:6px 0}
+.hero h2{font-size:clamp(20px,3vw,26px);color:var(--accent);font-weight:600;margin-bottom:14px}
+.hero p{color:var(--muted);max-width:54ch;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 24px;border-radius:30px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid var(--accent);color:var(--text)}
+.btn.main{background:var(--accent);color:var(--on-accent)}
+.btn:hover{box-shadow:0 6px 20px var(--glow);transform:translateY(-2px)}
+.photo{position:relative;justify-self:center;width:min(320px,80%);aspect-ratio:1;border-radius:50%;border:4px solid var(--accent);background:var(--card);display:grid;place-items:center;font-size:84px;font-weight:700;color:var(--accent);box-shadow:0 0 60px var(--glow)}
+.photo img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.badge{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:30px;padding:6px 14px;font-size:13px;font-weight:600;white-space:nowrap}
+.b1{top:6%;right:-8%}.b2{bottom:18%;left:-12%}.b3{bottom:0;right:2%}
+.grid{display:grid;gap:20px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.stat{text-align:center}
+.stat strong{display:block;font-size:42px;font-weight:700;color:var(--accent);line-height:1.1}
+.stat span{color:var(--muted);font-size:14px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.about p{margin:0 0 12px;color:var(--muted)}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{margin:0;color:var(--muted)}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--glow);color:var(--accent);display:grid;place-items:center;font-size:22px;margin-bottom:14px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 12px;border-radius:20px;background:var(--glow);color:var(--accent);margin-bottom:12px}
+.plink{display:inline-block;margin-top:14px;font-weight:600;font-size:14px;color:var(--accent);text-decoration:none;border-bottom:2px solid var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:5px 14px;border:1px solid var(--line);border-radius:20px;font-size:14px;color:var(--muted)}
+ul{margin:10px 0 0;padding-left:18px;color:var(--muted)}
+li{margin-bottom:5px}
+.tl{max-width:820px;margin:auto}
+.job{position:relative;border-left:2px solid var(--line);padding:0 0 26px 28px}
+.job::before{content:"";position:absolute;left:-8px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--accent)}
+.job time{font-size:13px;color:var(--accent2);font-weight:600}
+.job h3{font-size:19px;margin:2px 0}
+.job em{font-style:normal;color:var(--muted);font-size:15px}
+.contact{text-align:center}
+.contact .btns{justify-content:center;margin-top:8px}
+footer{text-align:center;padding:56px 24px 32px;color:var(--muted);font-size:14px}
+@media(max-width:780px){.hero,.about{grid-template-columns:1fr}.photo{order:-1;width:220px;font-size:60px}.b1{right:-14%}.b2{left:-16%}section{padding-top:60px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav><a class="logo" href="#home">M<b>M.</b></a><a href="#about">About</a><a href="#analytics">Analytics</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero" id="home">
+<div>
+<span class="hi">👋 Welcome, I’m</span>
+<h1>Mariam Medhat Omar</h1>
+<h2>Data Analyst & Technical Trainer</h2>
+<p>I turn raw data into clear dashboards and decisions, and I teach learners across Egypt’s national digital programs to do the same.</p>
+<div class="btns"><a class="btn main" href="#projects">View projects</a><a class="btn" href="Mariam_Medhat_CV.pdf" target="_blank" rel="noopener">Download CV</a><a class="btn" href="#contact">Contact me</a></div>
+</div>
+<div class="photo"><img src="photo.jpg" alt="Photo of Mariam Medhat" width="560" height="560"><span class="badge b1">Power BI</span><span class="badge b2">Python & SQL</span><span class="badge b3">Technical Trainer</span></div>
+</section>
+
+<section id="about">
+<h2 class="title">About me</h2>
+<div class="about">
+<div class="card"><p>I’m a freelance data analyst who has delivered 10+ projects in Excel and Power BI, cleaning datasets of 10,000+ records and turning them into business insights with a 5/5 client rating.</p><p>I’m also a technical trainer. I’ve mentored 100+ learners, taught Data Analysis, Python, SQL and Power BI for the National Telecommunication Institute, and coached groups in the Digital Egypt Pioneers Initiative.</p><p>I’m studying Computers and Data Science at Alexandria University (2023 – present).</p></div>
+<div class="card"><h3>Current roles</h3><ul><li>Technical Coach, Digital Egypt Pioneers Initiative</li><li>Freelance Data Analyst, Khamsat / Mostaql</li><li>Freelance Instructor, NTI via EYouth</li></ul><h3 style="margin-top:20px">Languages</h3><p>Arabic (native), English (fluent, C2)</p></div>
+</div>
+</section>
+
+<section id="analytics">
+<h2 class="title">My work in numbers</h2>
+<p class="sub">A quick dashboard of what I’ve delivered so far.</p>
+<div class="grid g4">
+<div class="card stat"><strong data-n="10" data-s="+">10+</strong><span>Client projects delivered</span></div>
+<div class="card stat"><strong data-n="100" data-s="+">100+</strong><span>Learners mentored</span></div>
+<div class="card stat"><strong data-n="20" data-s="%">20%</strong><span>Learner performance gain</span></div>
+<div class="card stat"><strong>5/5</strong><span>Client satisfaction</span></div>
+</div>
+</section>
+
+<section id="services">
+<h2 class="title">My services</h2>
+<p class="sub">What I can do for your data and your team.</p>
+<div class="grid g3">
+<div class="card"><div class="ico">📊</div><h3>Data visualization</h3><p>Interactive dashboards in Power BI and Excel that tell a clear story.</p></div>
+<div class="card"><div class="ico">🧹</div><h3>Data analysis</h3><p>Cleaning and analyzing datasets with Python and SQL to find what matters.</p></div>
+<div class="card"><div class="ico">🤖</div><h3>Machine learning</h3><p>Predictive models for churn, performance and other business questions.</p></div>
+<div class="card"><div class="ico">🎓</div><h3>Training & mentoring</h3><p>Hands-on coaching in data analysis, with practice datasets and feedback.</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="title">Featured projects</h2>
+<p class="sub">Hands-on work from data cleaning to dashboards and models.</p>
+<div class="grid g3">
+<div class="card"><span class="tag">Power BI</span><h3>Egypt Real Estate Analysis</h3><ul><li>Interactive Power BI report on the Egyptian real estate market.</li></ul><a class="plink" href="https://app.powerbi.com/view?r=eyJrIjoiNzVmZjFlNzgtYzUzMS00YTA0LTk3YzAtMjk3ZDQwY2VhNmIzIiwidCI6ImVhZjYyNGM4LWEwYzQtNDE5NS04N2QyLTQ0M2U1ZDc1MTZjZCIsImMiOjh9" target="_blank" rel="noopener">View project</a></div>
+<div class="card"><span class="tag">Power BI · Excel</span><h3>Contract, Payments & Retention Dashboard</h3><ul><li>Interactive view of contracts and retention trends.</li><li>Reporting time cut by 50%.</li><li>3 key retention drivers, linked to a 15% improvement.</li></ul><a class="plink" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiYjA0YjRjMmUtNTQ0Ny00ZjI0LTk4OTYtYTMxYmNjNTQ4NmI3IiwidCI6ImVhZjYyNGM4LWEwYzQtNDE5NS04N2QyLTQ0M2U1ZDc1MTZjZCIsImMiOjh9">View project</a></div>
+<div class="card"><span class="tag">Power BI</span><h3>Attrition & Compensation Dashboard</h3><ul><li>HR analytics on employee attrition and pay.</li><li>Shows the insights behind why employees leave.</li></ul><a class="plink" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiOTNjYTkzNGEtMWI3ZC00YzdjLTkyNWEtNzM0NmU4NzRmNDA2IiwidCI6ImVhZjYyNGM4LWEwYzQtNDE5NS04N2QyLTQ0M2U1ZDc1MTZjZCIsImMiOjh9">View project</a></div>
+<div class="card"><span class="tag">Power BI · Python</span><h3>Telco Customer Churn Analysis</h3><ul><li>Python preprocessing and a Power BI dashboard.</li><li>Key churn risk indicators from customer behavior.</li></ul><a class="plink" href="https://github.com/MariamMedhat005">View project</a></div>
+<div class="card"><span class="tag">Machine learning</span><h3>Academic Performance Analysis</h3><ul><li>SVM and neural networks with 87% accuracy.</li><li>5,000+ records analyzed for key factors.</li></ul><a class="plink" href="https://github.com/MariamMedhat005">View project</a></div>
+<div class="card"><span class="tag">Power BI</span><h3>Social Media Data Analysis</h3><ul><li>Engagement rates and audience trends across channels.</li><li>Recommendations to optimize campaigns.</li></ul><a class="plink" href="https://github.com/MariamMedhat005">View project</a></div>
+</div>
+<div class="btns" style="justify-content:center;margin-top:28px"><a class="btn" href="https://github.com/MariamMedhat005">More on GitHub</a></div>
+</section>
+
+<section id="experience">
+<h2 class="title">My experience</h2>
+<p class="sub">Training, coordination and freelance analysis.</p>
+<div class="tl">
+<div class="job"><time>04/2026 – Present</time><h3>Freelance Technical Coach</h3><em>Digital Egypt Pioneers Initiative · Freelance YARD, Elharefa, Nova Mind</em><ul><li>Coached 50+ learners in Excel and Power BI.</li><li>Mentored groups of 10–15 learners per session.</li><li>Guided 15+ hands-on projects.</li></ul></div>
+<div class="job"><time>01/2026 – Present</time><h3>Freelance Data Analyst</h3><em>Khamsat / Mostaql</em><ul><li>10+ Excel and Power BI projects for real clients.</li><li>Cleaned datasets of 10,000+ records.</li></ul></div>
+<div class="job"><time>07/2026 – 09/2026</time><h3>Freelance Instructor</h3><em>National Telecommunication Institute · via EYouth</em><ul><li>Taught Data Analysis, Python, SQL and Power BI with labs and case studies.</li></ul></div>
+<div class="job"><time>05/2026 – 08/2026</time><h3>Program Coordinator</h3><em>Digital Egypt Cubs Initiative · via EYouth</em><ul><li>Coordinated 20+ sessions and followed up with 100+ participants.</li></ul></div>
+<div class="job"><time>09/2025 – 01/2026</time><h3>Data Analytics Mentor</h3><em>Arabian Academy</em><ul><li>Mentored 100+ learners and raised performance by 20%.</li><li>Built 10+ training materials and practice datasets.</li></ul></div>
+<div class="job"><time>02/2025 – 03/2025</time><h3>AI Data Analyst Intern</h3><em>Excelerate · Remote</em><ul><li>Python, pandas and matplotlib analysis; models with 85% accuracy.</li></ul></div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="title">My skills</h2>
+<p class="sub">Analytics capabilities, tools and professional skills.</p>
+<div class="grid g3">
+<div class="card"><h3>Data analytics</h3><div class="chips"><span>Data wrangling</span><span>Statistical analysis</span><span>A/B testing</span><span>Predictive modeling</span><span>Data modeling</span></div></div>
+<div class="card"><h3>Tools & technologies</h3><div class="chips"><span>Power BI</span><span>Excel</span><span>Power Query</span><span>DAX</span><span>Python</span><span>pandas</span><span>NumPy</span><span>scikit-learn</span><span>SQL</span><span>R</span><span>matplotlib</span><span>seaborn</span><span>Git/GitHub</span><span>Jupyter</span><span>Google Colab</span></div></div>
+<div class="card"><h3>Professional skills</h3><div class="chips"><span>Communication</span><span>Presentation</span><span>Problem solving</span><span>Critical thinking</span><span>Leadership</span><span>Coaching & mentoring</span></div></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="title">Get in touch</h2>
+<p class="sub">Available for data analysis projects, dashboards and technical training.</p>
+<div class="btns"><a class="btn main" href="mailto:mariammedhat337@gmail.com">mariammedhat337@gmail.com</a><a class="btn" href="tel:+201285931703">+20 128 593 1703</a><a class="btn" href="https://linkedin.com/in/mariammedhat155">LinkedIn</a><a class="btn" href="https://github.com/MariamMedhat005">GitHub</a><a class="btn" href="Mariam_Medhat_CV.pdf" target="_blank" rel="noopener">Download CV</a></div>
+</section>
+</main>
+<footer>© 2026 Mariam Medhat Omar. All rights reserved.</footer>
+<script>
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+document.querySelectorAll('[data-n]').forEach(function(el){
+var n=+el.dataset.n,s=el.dataset.s||'',t0=null;
+function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1200,1);el.textContent=Math.round(n*p)+s;if(p<1)requestAnimationFrame(f)}
+new IntersectionObserver(function(e,o){if(e[0].isIntersecting){requestAnimationFrame(f);o.disconnect()}}).observe(el)})}
+</script>
+</body>
+</html>
